@@ -1,0 +1,73 @@
+/* 전체 페이지 스타일 */
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.6;
+    color: #f7314e;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* 프로필 박스 스타일 */
+.profile-box {
+    background-color: #f1dfdf;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(244, 68, 68, 0.1);
+}
+
+.profile-box h1 {
+    color: #f4397a;
+}
+
+.profile-box p {
+    font-size: 1.1em;
+    color: #f380d0;
+}
+
+/* 프로필 사진 스타일 */
+.profile-photo img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(231, 77, 77, 0.1);
+    margin: 20px auto;
+    display: block;
+}
+
+/* 섹션 공통 스타일 */
+section {
+    background-color: #f5dde5;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #f85593;
+    border-bottom: 2px solid #ff3974;
+    padding-bottom: 10px;
+}
+
+/* 링크 스타일 */
+a {
+    color: #fb1639;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 푸터 스타일 */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fc8dae;
+    color: #fff;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
